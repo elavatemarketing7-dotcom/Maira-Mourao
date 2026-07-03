@@ -1,0 +1,6 @@
+{
+  "name": "Dra. Maira Mourao - Harmonizacao Facial",
+  "description": "Landing page premium, moderna e altamente persuasiva para agendamento de Harmonização Facial com a Dra. Maíra Mourão.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

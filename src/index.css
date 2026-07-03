@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Water+Brush&family=Alex+Brush&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-signature: "Alex Brush", cursive;
+  
+  --color-gold-50: #faf6f0;
+  --color-gold-100: #f3e6d5;
+  --color-gold-200: #e5cbaf;
+  --color-gold-300: #c2a378; /* Sleek theme gold */
+  --color-gold-400: #b59263;
+  --color-gold-500: #a27f50;
+  --color-gold-600: #816238;
+  
+  --color-emerald-dark: #080808; /* Dark premium background as requested in Sleek theme */
+  --color-warm-cream: #0f0f0f;   /* Matte black for section alternation */
+}
+
+/* Custom animation classes and custom scrollbars */
+html {
+  scroll-behavior: smooth;
+  background-color: #080808;
+}
+
+body {
+  background-color: #080808;
+  color: #f5f5f5;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c2a378;
+  border-radius: 3px;
+}
+
+/* Custom marquee animations */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 25s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Pulse animation for the main CTA */
+@keyframes pulse-gold {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(194, 163, 120, 0.4); }
+  50% { transform: scale(1.02); box-shadow: 0 0 0 8px rgba(194, 163, 120, 0); }
+}
+
+.animate-pulse-gold {
+  animation: pulse-gold 2s infinite ease-in-out;
+}
+
